@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PropCallSheet Ω Signals</title>
-<meta name="description" content="PropCallSheet Ω Signals: a TradingView indicator for MNQ, MES and MBT with BUY/SELL calls, trade boxes, zones and a dashboard, plus the private Telegram signals channel. Founding 50: $50 once.">
+<title>PropCallSheet Zone Flow</title>
+<meta name="description" content="PropCallSheet Zone Flow: a TradingView indicator with Buy/Sell Zones and colour-coded BUY/SELL calls (strong, testing, risky) for crypto, Nasdaq, S&amp;P and index ETFs. Founding 50: $50 once.">
 <!--
   ============================================================
   BUY LINKS: the ONLY place to change Stripe checkout links.
@@ -184,9 +184,9 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:
 
 <header class="hero" id="top">
   <div class="copy">
-    <span class="eyebrow">TradingView indicator · MNQ · MES · MBT</span>
-    <h1>PropCallSheet Ω Signals</h1>
-    <p class="lead">BUY and SELL calls on your TradingView chart for Micro Nasdaq, Micro S&amp;P and Micro Bitcoin futures, each with an entry, a stop and three targets. Plus the private Telegram signals channel.</p>
+    <span class="eyebrow">TradingView indicator · Crypto · Nasdaq · S&amp;P · ETFs</span>
+    <h1>PropCallSheet Zone Flow</h1>
+    <p class="lead">Buy Zone / Sell Zone labels on every timeframe, plus BUY and SELL calls that are colour-coded by how well each call type has held up on trades the backtest never saw: <strong>green</strong> strong, <strong>yellow</strong> testing, <strong>red</strong> risky. You see the risk before you decide.</p>
     <div class="callout" data-show="founder"><span class="eyebrow">Founding 50 · first 50 buyers only</span><p><strong>Lifetime access for $50, once.</strong> After 50 sales the price goes to $499.</p></div>
     <div class="ctas">
       <a class="btn primary big" href="#founding" data-checkout="founder" data-show="founder">Get Founding 50 · $50<small>One payment · lifetime access</small></a>
@@ -197,41 +197,39 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:
     <p class="musts">18+ only · Not financial advice · Personal licence, no file sharing · <a href="#risk">Risk</a></p>
   </div>
   <article class="sample" aria-label="Example of a call on the chart">
-    <header><span>MNQ1! · 1H · example layout</span><span class="tag">Illustration</span></header>
-    <span class="pill">BUY<small>Q 7/10 · 9/17 agree</small></span>
+    <header><span>BTCUSD · 1H · example layout</span><span class="tag">Illustration</span></header>
+    <span class="pill" style="background:#00c853;color:#fff">SELL · 1H FLOW<small>STRONG · PAPER</small></span>
     <div class="rows">
-      <div class="row" style="--c:var(--buy)"><span>TP 3</span><span>3.0R</span></div>
-      <div class="row" style="--c:var(--buy)"><span>TP 2</span><span>2.0R</span></div>
-      <div class="row" style="--c:var(--buy)"><span>TP 1</span><span>1.0R</span></div>
-      <div class="row" style="--c:#ffffff"><span>Entry</span><span>price</span></div>
       <div class="row" style="--c:var(--sell)"><span>Stop</span><span>-1.0R</span></div>
+      <div class="row" style="--c:#ffffff"><span>Entry</span><span>price</span></div>
+      <div class="row" style="--c:var(--buy)"><span>Half off</span><span>+0.25R</span></div>
+      <div class="row" style="--c:var(--buy)"><span>Rest</span><span>+3.0R</span></div>
     </div>
-    <div class="note">Q = the call's quality score out of 10. 9/17 = how many of the 17 built-in setups agree. Neither is a probability or a prediction. Layout only, not a real trade.</div>
+    <div class="note">Green STRONG / yellow TESTING / red RISKY tells you how that call type and side has done on calls the backtest never saw. Hover a call on your chart for its numbers. A tier is not a probability or a promise. Layout only, not a real trade.</div>
   </article>
 </header>
 
 <div class="contracts" aria-label="Supported markets">
-  <div><span class="sym">MNQ</span><span>Micro E-mini Nasdaq-100</span><span class="spec">CME micro</span></div>
-  <div><span class="sym">MES</span><span>Micro E-mini S&amp;P 500</span><span class="spec">CME micro</span></div>
-  <div><span class="sym">MBT</span><span>Micro Bitcoin</span><span class="spec">CME micro</span></div>
+  <div><span class="sym">BTC · ETH · SOL</span><span>Crypto</span><span class="spec">all calls</span></div>
+  <div><span class="sym">NQ · MNQ · ES · MES</span><span>Nasdaq and S&amp;P futures</span><span class="spec">4H calls</span></div>
+  <div><span class="sym">SPY · QQQ · IWM · DIA</span><span>Index ETFs</span><span class="spec">month-end calls</span></div>
 </div>
 
 <section id="what">
   <div class="head"><span class="eyebrow">What you get</span><h2>Everything on one chart.</h2></div>
   <figure class="shot">
-    <img src="assets/chart.png" alt="PropCallSheet Ω Signals on a TradingView MNQ chart: a BUY label under a candle, a trade box with entry, stop and TP1 to TP3 tags, zones and the dashboard in the top-right corner" width="1600" height="900" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')">
+    <img src="assets/chart.png" alt="PropCallSheet Zone Flow on a TradingView chart: Buy Zone and Sell Zone labels, coloured candles and colour-coded BUY and SELL calls" width="1600" height="900" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg')">
     <div class="ph">Chart screenshot coming soon</div>
     <figcaption><strong>Paper-tested: hypothetical results.</strong> Any figures visible on the chart or dashboard come from simulated trading. Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under- or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profit or losses similar to those shown.</figcaption>
   </figure>
   <div class="features">
-    <div class="feature"><span class="k">Calls</span><h3>BUY and SELL labels</h3><p>BUY prints under the candle, SELL above it. Each label has its own strength line, like <code>Q 7/10 · 9/17 agree</code>: the call's quality score and how many of the 17 built-in setups agree. Calls are decided on bar close.</p></div>
-    <div class="feature"><span class="k">Trade box</span><h3>Entry, stop, TP1 / TP2 / TP3</h3><p>Every call draws a box with entry, stop and three target tags. A dashed target path shows where the targets sit. It is an illustration, not a forecast.</p></div>
-    <div class="feature"><span class="k">Structure</span><h3>FVG, BOS / ChoCH, supply and demand</h3><p>Fair value gaps, breaks of structure, changes of character and supply/demand zones are marked. Hover any tag for a plain explanation of what it means.</p></div>
-    <div class="feature"><span class="k">Dashboard</span><h3>Top-right summary</h3><p>Bias on 1H, 4H and Daily, the current session, the next move for an open call, today's calls and paper-tested stats, labelled "Paper-tested: hypothetical results".</p></div>
-    <div class="feature"><span class="k">Daily layer</span><h3>RSI(2) and IBS paper calls</h3><p>Separate daily calls from two classic rules, tagged <code>PAPER</code> on the chart. They are shown for study and stay marked as paper calls.</p></div>
-    <div class="feature"><span class="k">News</span><h3>Skips Fed (FOMC) days</h3><p>No new calls from 24 hours before to 2 hours after a scheduled Fed (FOMC) decision. You can switch it off in settings.</p></div>
-    <div class="feature"><span class="k">Alerts</span><h3>TradingView alerts</h3><p>Set alerts for new calls, target and stop events, so you hear about a call without watching the chart.</p></div>
-    <div class="feature"><span class="k">Telegram</span><h3>Private signals channel</h3><p>Calls also post to a private members-only Telegram channel, so they reach your phone as a normal notification.</p></div>
+    <div class="feature"><span class="k">Tiers</span><h3>Calls colour-coded by risk</h3><p>Every call is <strong>green STRONG</strong> (30+ calls the backtest never saw, profit factor 1.3+, 60%+ wins), <strong>yellow TESTING</strong> (good history, not enough new calls yet) or <strong>red RISKY</strong> (lost money on new calls). Red calls can be hidden. Hover any call for its entry, stop, targets and numbers.</p></div>
+    <div class="feature"><span class="k">4H FLOW</span><h3>The main call, on any chart</h3><p>A 4-hour zone flip with the 200 EMA and strong buying or selling pressure. Stop 1.5 ATR, half off at +0.5R, the rest trails the zone line. Shows on any timeframe when the 4-hour bar closes.</p></div>
+    <div class="feature"><span class="k">1H FLOW · 2H PULLBACK</span><h3>Faster crypto calls</h3><p>Hourly zone flips and 2-hour pullbacks for Bitcoin, Ethereum and Solana, each with its own exits tuned for win rate and reward.</p></div>
+    <div class="feature"><span class="k">Month-end</span><h3>Index ETF calls</h3><p>A few times a year, when stocks lag bonds into month end, a buy call on SPY, QQQ, IWM or DIA.</p></div>
+    <div class="feature"><span class="k">Zones</span><h3>Buy Zone / Sell Zone on every timeframe</h3><p>Zone labels, coloured candles, trend dots and a higher-timeframe ribbon, for reading the chart. Zones are not trade calls.</p></div>
+    <div class="feature"><span class="k">Alerts</span><h3>TradingView alerts</h3><p>Alerts for new calls (with their tier), half-off and exits, so you hear about a call without watching the chart.</p></div>
+    <div class="feature"><span class="k">Telegram</span><h3>Delivered by our bot</h3><p>The bot sends your indicator file and install steps after you pay. A members-only signals channel is opening soon.</p></div>
     <div class="feature"><span class="k">Updates</span><h3>Free updates</h3><p>Send <code>/indicator</code> to the bot any time to get the latest version of the indicator.</p></div>
   </div>
 </section>
@@ -241,7 +239,7 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:
   <ol class="steps">
     <li><h3>Pay on Stripe</h3><p>Founding 50 ($50 once, first 50 buyers) or Lifetime ($499 once). Use an email you can reach, then check your inbox (and spam) for an email from PropCallSheet.</p></li>
     <li><h3>Claim in Telegram</h3><p>Open <a href="https://t.me/PropCallSheetSignals_bot" rel="noopener">@PropCallSheetSignals_bot</a> and send <code>/claim</code> with your checkout email, for example <code>/claim you@example.com</code>.</p></li>
-    <li><h3>Get the indicator</h3><p>The bot checks your payment and sends the indicator file and install steps, and unlocks your member features in the bot (alerts for your risk level, trade tracking).</p></li>
+    <li><h3>Get the indicator</h3><p>The bot checks your payment and sends the Zone Flow indicator file and install steps.</p></li>
   </ol>
   <div class="install" id="install">
     <h3>How to install on TradingView</h3>
@@ -251,26 +249,26 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:
       <li>Open the <strong>Pine Editor</strong> at the bottom of the chart.</li>
       <li>Select everything in the editor (<strong>Ctrl+A</strong>, or Cmd+A on Mac) and <strong>paste</strong> (Ctrl+V).</li>
       <li>Click <strong>Save</strong>, then <strong>Add to chart</strong>.</li>
-      <li>Pick <strong>MNQ, MES or MBT</strong>. Calls are tuned for the 1H chart, which matches the Telegram channel.</li>
-      <li>For alerts: <strong>Create alert</strong>, choose <strong>PCS Ω</strong> as the condition, pick the call or event you want.</li>
+      <li>Open <strong>BTC, ETH, SOL, NQ/MNQ, ES/MES or SPY/QQQ/IWM/DIA</strong> on any timeframe.</li>
+      <li>For alerts: <strong>Create alert</strong>, choose <strong>PCS ZFlow</strong> as the condition, pick the call or event you want (or "any alert() function call" to get the tier in the message).</li>
     </ol>
     <p class="fine">Works on any TradingView account, free or paid. New version? Send <code>/indicator</code> to the bot and repeat steps 1 to 5.</p>
   </div>
 </section>
 
 <section id="pricing">
-  <div class="head"><span class="eyebrow">Pricing</span><h2>Pay once. Keep it.</h2><p class="fine">Every plan includes the PropCallSheet Ω Signals indicator, its updates and the private Telegram signals channel.</p></div>
+  <div class="head"><span class="eyebrow">Pricing</span><h2>Pay once. Keep it.</h2><p class="fine">Every plan includes the PropCallSheet Zone Flow indicator and its updates.</p></div>
   <article class="founder" id="founding" aria-labelledby="founding-h">
     <div class="copy">
       <span class="eyebrow">Founding 50 · Opening offer</span>
       <h2 id="founding-h">Be one of the first 50.</h2>
-      <p>Founders pay $50 once and keep the indicator, its updates and the private channel for as long as PropCallSheet operates them. That is a tenth of the regular $499 lifetime price.</p>
+      <p>Founders pay $50 once and keep the indicator and its updates for as long as PropCallSheet operates them. That is a tenth of the regular $499 lifetime price.</p>
       <p class="fine">Only 50 spots, never reopened. Checkout closes itself after the 50th sale.</p>
     </div>
     <div class="buy">
       <div class="price">$50<small> once</small></div>
       <span class="anchor">Regular lifetime: <s>$499</s></span>
-      <ul><li>PropCallSheet Ω Signals indicator</li><li>Free updates via /indicator</li><li>Private Telegram channel</li><li>MNQ, MES and MBT</li><li>No renewals</li></ul>
+      <ul><li>PropCallSheet Zone Flow indicator</li><li>Colour-coded calls: strong / testing / risky</li><li>Free updates via /indicator</li><li>Crypto, Nasdaq, S&amp;P and index ETFs</li><li>No renewals</li></ul>
       <a class="btn primary big" href="#founding" data-checkout="founder" data-show="founder">Claim a founding spot</a>
       <p class="spots" data-spots data-show="founder" hidden></p>
       <div class="soldout" data-show="regular">SOLD OUT · all 50 founding spots claimed</div>
@@ -282,21 +280,21 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:
       <h3>Lifetime</h3>
       <div class="price">$499<small> once</small></div>
       <p class="fine">Pay once, no renewals.</p>
-      <ul><li>Indicator + free updates</li><li>Private Telegram channel</li><li>MNQ, MES and MBT</li><li>Priority support</li></ul>
+      <ul><li>Indicator + free updates</li><li>Colour-coded calls</li><li>Crypto, Nasdaq, S&amp;P and index ETFs</li><li>Priority support</li></ul>
       <a class="btn primary" href="#pricing" data-checkout="lifetime">Buy lifetime</a>
     </div>
     <div class="plan">
       <h3>Monthly</h3>
       <div class="price">$49.99<small> / month</small></div>
       <p class="fine">Not on sale yet.</p>
-      <ul><li>Indicator + updates</li><li>Private Telegram channel</li><li>Cancel any time</li></ul>
+      <ul><li>Indicator + updates</li><li>Colour-coded calls</li><li>Cancel any time</li></ul>
       <a class="btn ghost" href="#pricing" data-checkout="monthly">Start monthly</a>
     </div>
     <div class="plan">
       <h3>Weekly</h3>
       <div class="price">$14.99<small> / week</small></div>
       <p class="fine">Not on sale yet.</p>
-      <ul><li>Indicator + updates</li><li>Private Telegram channel</li><li>Cancel any time</li></ul>
+      <ul><li>Indicator + updates</li><li>Colour-coded calls</li><li>Cancel any time</li></ul>
       <a class="btn ghost" href="#pricing" data-checkout="weekly">Start weekly</a>
     </div>
   </div>
@@ -306,27 +304,27 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:
 <section id="faq">
   <div class="head"><span class="eyebrow">FAQ</span><h2>Questions</h2></div>
   <div class="faq">
-    <details><summary>What do I get when I pay?</summary><p>The PropCallSheet Ω Signals TradingView indicator (file plus install steps, sent by the bot), free updates through <code>/indicator</code>, and access to the private Telegram signals channel.</p></details>
-    <details><summary>How do I get it after paying?</summary><p>Open <a href="https://t.me/PropCallSheetSignals_bot" rel="noopener">@PropCallSheetSignals_bot</a> on Telegram and send <code>/claim</code> followed by the email you used at checkout. The bot checks your payment, then sends the indicator file and install steps and unlocks your member features. Send <code>/indicator</code> any time for the latest version.</p></details>
-    <details><summary>Can I use it on my phone?</summary><p>Installing needs the Pine Editor on tradingview.com (a computer, or a phone browser in desktop mode). Telegram calls work on any phone.</p></details>
-    <details><summary>What does "Q 7/10 · 9/17 agree" mean?</summary><p>Q is the call's quality score out of 10 (it blends how many setups agree, higher-timeframe trend, market type, session and stretch). 9/17 is how many of the 17 built-in setups vote with the call. Neither is a probability or a promise about the trade.</p></details>
+    <details><summary>What do I get when I pay?</summary><p>The PropCallSheet Zone Flow TradingView indicator (file plus install steps, sent by the bot) and free updates through <code>/indicator</code>.</p></details>
+    <details><summary>How do I get it after paying?</summary><p>Open <a href="https://t.me/PropCallSheetSignals_bot" rel="noopener">@PropCallSheetSignals_bot</a> on Telegram and send <code>/claim</code> followed by the email you used at checkout. The bot checks your payment, then sends the indicator file and install steps. Send <code>/indicator</code> any time for the latest version.</p></details>
+    <details><summary>Can I use it on my phone?</summary><p>Installing needs the Pine Editor on tradingview.com (a computer, or a phone browser in desktop mode). Once it is on your TradingView account, alerts and charts work in the TradingView phone app.</p></details>
+    <details><summary>What do green, yellow and red calls mean?</summary><p>Each call type and side (for example "1H FLOW SELL") gets a tier from how it did on calls made after its rules were fixed, which the backtest never saw. Green STRONG: 30+ such calls, profit factor 1.3 or more, 60%+ wins, positive on average. Yellow TESTING: good history but not enough new calls yet. Red RISKY: it lost money on new calls or failed its history test. Tiers are paper-tested (hypothetical) and are updated as new calls come in. They are not a probability or a promise.</p></details>
     <details><summary>Does it repaint?</summary><p>Calls are decided when the bar closes, so a printed call does not move or disappear afterwards.</p></details>
     <details><summary>What is the Founding 50?</summary><p>Our launch offer. The first 50 buyers pay $50 once, on the same terms as the $499 lifetime plan. Checkout stops after the 50th sale and the offer does not come back.</p></details>
     <details><summary>Do I need a paid TradingView plan?</summary><p>No. The indicator works on any TradingView account, free or paid. Paid plans only add more indicators per chart and more alerts. Telegram is free.</p></details>
-    <details><summary>Which markets are covered?</summary><p>Micro E-mini Nasdaq-100 (MNQ), Micro E-mini S&amp;P 500 (MES) and CME Micro Bitcoin (MBT). The indicator also plots on the full-size contracts, since price action is the same.</p></details>
-    <details><summary>Does it place trades for me?</summary><p>No. The indicator and the channel are analysis tools. You decide whether to take a trade, and you place and manage orders with your own broker.</p></details>
+    <details><summary>Which markets are covered?</summary><p>Bitcoin, Ethereum and Solana (all call types), Nasdaq and S&amp;P futures including MNQ and MES (4H calls), and SPY, QQQ, IWM and DIA (month-end calls). Zones show on any chart.</p></details>
+    <details><summary>Does it place trades for me?</summary><p>No. The indicator is an analysis tool. You decide whether to take a trade, and you place and manage orders with your own broker.</p></details>
     <details><summary>Can I use it for prop firm evaluations?</summary><p>Many prop firms allow third-party signals and indicators, but rules differ. Check your firm's terms before using it on a funded or evaluation account. We don't sell, fund or evaluate prop firm accounts.</p></details>
     <details><summary>How do I cancel?</summary><p>Founding 50 and Lifetime are single payments, so there is nothing to cancel. Once weekly and monthly plans open, you can cancel from the <a href="#" data-portal-link>manage subscription</a> page with your checkout email.</p></details>
-    <details><summary>Can I get a refund?</summary><p>Payments are not refunded once you have claimed access in the bot (which sends the indicator file) or joined the channel, or for partial periods. If you were charged by mistake or could not get access, email <a href="mailto:swainwebstudio@gmail.com">swainwebstudio@gmail.com</a> within 7 days and we will make it right. Full policy: <a href="legal.html#refunds">Refunds</a>.</p></details>
+    <details><summary>Can I get a refund?</summary><p>Payments are not refunded once you have claimed access in the bot (which sends the indicator file), or for partial periods. If you were charged by mistake or could not get access, email <a href="mailto:swainwebstudio@gmail.com">swainwebstudio@gmail.com</a> within 7 days and we will make it right. Full policy: <a href="legal.html#refunds">Refunds</a>.</p></details>
     <details><summary>I paid but have no access</summary><p>Make sure you sent <code>/claim</code> with the exact email you used at checkout. If the bot still can't find your payment, email <a href="mailto:swainwebstudio@gmail.com">swainwebstudio@gmail.com</a> from your checkout email.</p></details>
-    <details><summary>What is your win rate?</summary><p>We don't sell on performance figures. Any stat on the indicator's dashboard is paper-tested: hypothetical results, and past results, real or simulated, do not predict future results. Judge the calls on your own chart before risking money. Every call the signals post, wins and losses, is listed on the <a href="track-record.html">track record</a> page.</p></details>
+    <details><summary>What is your win rate?</summary><p>We don't sell on performance figures. The numbers behind each call's colour (shown when you hover it) are paper-tested: hypothetical results, and past results, real or simulated, do not predict future results. Win rate alone is misleading: a call can win often and still lose money if its losses are bigger, so every figure comes with profit factor and average result per trade. Judge the calls on your own chart before risking money.</p></details>
   </div>
 </section>
 
 <section id="risk" class="risk" aria-labelledby="risk-h">
   <h2 id="risk-h">Risk disclosure</h2>
   <p>Trading futures and cryptocurrency involves substantial risk of loss and is not suitable for every investor. Leverage means you can lose more than your initial deposit. Only trade with money you can afford to lose. You must be 18 or older to buy or use PropCallSheet.</p>
-  <p>PropCallSheet provides educational and informational tools only. Nothing on this site, in the channel or in the indicator is financial, investment or trading advice, or a recommendation to buy or sell any instrument. We are not a registered investment adviser, broker or commodity trading advisor.</p>
+  <p>PropCallSheet provides educational and informational tools only. Nothing on this site, in the bot or in the indicator is financial, investment or trading advice, or a recommendation to buy or sell any instrument. We are not a registered investment adviser, broker or commodity trading advisor.</p>
   <p>Paper-tested: hypothetical results. Signals can be wrong, late, or missed because of data, platform or connection issues. Any win rate, backtest or paper result shown, including on the indicator's dashboard, is based on simulated or hypothetical performance results that have certain inherent limitations. Unlike the results shown in an actual performance record, these results do not represent actual trading. Also, because these trades have not actually been executed, these results may have under- or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated or hypothetical trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profits or losses similar to these being shown. You are solely responsible for your own trading decisions and results.</p>
 </section>
 
