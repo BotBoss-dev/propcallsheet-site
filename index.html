@@ -12,12 +12,13 @@
   for the LIVE Stripe payment links (and the live portal link).
   founder  = Founding 50, $50 once (set "limit 50" in Stripe)
   lifetime = Lifetime, $499 once
-  phase    = "founder" while Founding 50 sells, "regular" after sellout
+  phase    = "founder" while Founding 50 sells, "regular" after sellout,
+             "paused" = no buy buttons (2026-12-15: paused while the new indicator is tested)
   ============================================================
 -->
 <script>
 window.PCS_CHECKOUT = {
-  phase:    "founder",
+  phase:    "paused",
   founder:  "https://buy.stripe.com/14AaEXePzev29pc0ILeAg03",
   lifetime: "https://buy.stripe.com/7sYcN5cHrgDa7h48bdeAg04",
   weekly:   "",
@@ -123,6 +124,7 @@ section{display:flex;flex-direction:column;gap:2rem;scroll-margin-top:1rem}
 .fine{font-size:.85rem;color:var(--muted)}
 /* Founding 50: body[data-phase] (set from PCS_CHECKOUT.phase) picks which copy shows; the script handles the buttons. */
 body:not([data-phase="regular"]) [data-show="regular"],body[data-phase="regular"] [data-show="founder"]{display:none}
+body:not([data-phase="paused"]) [data-show="paused"],body[data-phase="paused"] [data-hide-paused]{display:none}
 .btn:not([href]){opacity:.6;cursor:default;transform:none}
 .callout{display:flex;flex-direction:column;gap:.45rem;border:1px solid var(--accent);border-left-width:4px;border-radius:10px;padding:.9rem 1.1rem;background:var(--surface)}
 .callout p{color:var(--muted);font-size:.95rem}
@@ -187,6 +189,7 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:
     <span class="eyebrow">TradingView indicator · MNQ · MES · MBT</span>
     <h1>PropCallSheet Ω Signals</h1>
     <p class="lead">BUY and SELL calls on your TradingView chart for Micro Nasdaq, Micro S&amp;P and Micro Bitcoin futures, each with an entry, a stop and three targets. Plus the private Telegram signals channel.</p>
+    <div class="callout" data-show="paused"><span class="eyebrow">Sales paused</span><p><strong>We paused new sales while we test the next version of the indicator.</strong> Every call type now has to prove itself on paper, call by call, before we sell it. Existing buyers keep access through <a href="https://t.me/PropCallSheetSignals_bot" rel="noopener">@PropCallSheetSignals_bot</a>.</p></div>
     <div class="callout" data-show="founder"><span class="eyebrow">Founding 50 · first 50 buyers only</span><p><strong>Lifetime access for $50, once.</strong> After 50 sales the price goes to $499.</p></div>
     <div class="ctas">
       <a class="btn primary big" href="#founding" data-checkout="founder" data-show="founder">Get Founding 50 · $50<small>One payment · lifetime access</small></a>
@@ -344,12 +347,13 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:
 // Wires every [data-checkout] button to the links in window.PCS_CHECKOUT (in <head>). Edit links there, not here.
 // phase "founder": Founding 50 + Lifetime sell. phase "regular" (after sellout): founder shows SOLD OUT, Lifetime sells.
 // Weekly/monthly stay "Coming soon" unless subsOpen is true AND their link is non-empty.
-(function(){var c=window.PCS_CHECKOUT||{},regular=c.phase==='regular',anySub=false;
-  document.body.dataset.phase=regular?'regular':'founder';
+(function(){var c=window.PCS_CHECKOUT||{},regular=c.phase==='regular',paused=c.phase==='paused',anySub=false;
+  document.body.dataset.phase=paused?'paused':regular?'regular':'founder';
   function off(a,text){a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.textContent=text;
     var p=a.closest('.plan');if(p)p.classList.add('off')}
   document.querySelectorAll('[data-checkout]').forEach(function(a){
     var plan=a.dataset.checkout,url=c[plan]||'';
+    if(paused)return off(a,'Sales paused');
     if(plan==='founder'){if(regular)return off(a,'Sold out')}
     else if(plan==='weekly'||plan==='monthly'){if(!c.subsOpen||!url)return off(a,'Coming soon');anySub=true}
     // window.PCS_SRC (track.js): the post this visitor came from, sent to Stripe so the bot counts sales per post
